@@ -1,0 +1,9 @@
+plant_id,plant_name,emissions_co2,emissions_nox,emissions_so2,date
+P001,Northland Power Plant,1250.5,45.2,12.8,2025-01-01
+P002,Southbay Energy,890.3,32.1,8.4,2025-01-01
+P003,Eastside Generator,1567.8,58.9,15.2,2025-01-01
+P004,Westpoint Facility,743.2,28.4,6.9,2025-01-01
+P005,Central Station,2103.4,78.1,22.3,2025-01-01
+P006,Riverside Plant,567.9,21.3,5.1,2025-01-01
+P007,Mountain View Energy,1890.1,69.8,18.7,2025-01-01
+P008,Coastal Generator,1345.6,49.2,13.4,2025-01-01

@@ -1,0 +1,15 @@
+{
+  "source_url": null,
+  "date_acquired": "2026-01-11",
+  "sha256": "40f32643ecc7cb2efe21853d11160fa53ca8ca320e26cbd6f1c466f3cb0a48f4",
+  "rows": 8,
+  "columns": [
+    "plant_id",
+    "plant_name",
+    "emissions_co2",
+    "emissions_nox",
+    "emissions_so2",
+    "date"
+  ],
+  "notes": "Original dataset, do not modify"
+}
